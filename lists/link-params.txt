@@ -1,0 +1,67 @@
+# The tracking parts of links that Tome OS takes out of copied and shared links (Sealed
+# Clipboard, in Wards). Shared by the clipboard (frameworks/base patch 0090), the share
+# sheet (packages/modules/IntentResolver) and Tome Home's tracker blocking, which hands
+# newer copies to the other two between builds (Settings.Global tome_link_params).
+#
+# One parameter name per line. A name ending in * covers every name starting that way.
+# "host,host:name,name" applies only on those sites and their subdomains; a host ending
+# in .* is that site under any country ending (amazon.* is amazon.com, amazon.co.uk...).
+# Names are matched without regard to case. Lines starting with # are notes.
+
+# Campaign tags, any site
+utm_*
+_ga
+_gl
+_hsenc
+_hsmi
+__hssc
+__hstc
+__hsfp
+hsctatracking
+mc_cid
+mc_eid
+mkt_tok
+oly_anon_id
+oly_enc_id
+rb_clickid
+s_cid
+vero_conv
+vero_id
+wickedid
+_openstat
+_branch_match_id
+_branch_referrer
+spm
+
+# Ad click ids, any site
+fbclid
+gclid
+gclsrc
+dclid
+gbraid
+wbraid
+gad_source
+gad_campaignid
+msclkid
+yclid
+ysclid
+twclid
+ttclid
+li_fat_id
+epik
+srsltid
+irclickid
+mibextid
+
+# Share ids that say who shared a link with whom
+youtube.com,youtu.be:si,feature,pp
+open.spotify.com:si,context
+instagram.com:igsh,igshid,img_index
+x.com,twitter.com:s,t,ref_src,ref_url
+threads.net,threads.com:xmt,slof
+tiktok.com:_r,_t,is_from_webapp,sender_device,share_app_id,share_link_id
+reddit.com:share_id,rdt,utm_name
+linkedin.com:trk,trackingid,lipi
+facebook.com:mibextid,sfnsn,rdid,share_url
+amazon.*:ref_,pd_rd_*,pf_rd_*,content-id,psc,_encoding,linkcode,tag
+aliexpress.*:aff_*,sk,dp,afsmartredirect
